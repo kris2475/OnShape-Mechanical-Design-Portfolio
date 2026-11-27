@@ -47,9 +47,7 @@ A multi-part mechanical barrel hinge designed to test knuckle alignment, leaf cl
   - **Group Mate:** Locked the stationary hinge leaf and central pin together into a rigid sub-group.
   - **Revolute Mate:** Applied between the knuckle bore of the moving leaf and the stationary pin axis to validate smooth swing kinematics without knuckle interference.
 
-![Door Hinge Assembly Motion Study](./media/Hinge-ezgif.com-video-to-gif-converter.gif)
-
-*(Fallback static render: `![Door Hinge Assembly](./media/door-hinge.png)`)*
+![Door Hinge Assembly Motion Study](Hinge-ezgif.com-video-to-gif-converter.gif)
 
 ---
 
