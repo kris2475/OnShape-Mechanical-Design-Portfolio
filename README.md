@@ -81,16 +81,7 @@ The models below chart my progression from basic prismatic extrusions to complex
 - **Piston & Cylinder:** Constrained a cylindrical rod inside a hexagonal housing using a **Slider** mate to restrict motion strictly to linear translation along a single axis.
 - **Basic Moving Assembly:** Grounded a filleted base block and attached a lever arm via a **Revolute** mate to test rotational pivot behaviour before moving on to multi-part assemblies.
 
----
 
-## Repository Structure
-
-```text
-├── media/
-│   ├── pizza-cutter-assembly.mp4
-│   ├── Hinge-ezgif.com-video-to-gif-converter.gif
-│   └── renders/
-└── README.md
 
 ## Next Steps in Development
 * **Parametric Configurations & Variables:** Implementing Onshape Variable Studios and configuration tables to drive families of parts from shared parameters.
