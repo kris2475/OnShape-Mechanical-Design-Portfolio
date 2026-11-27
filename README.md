@@ -35,7 +35,7 @@ A three-component functional assembly comprising a contoured handle, axle pin, a
   - **Fastened Mate:** Fixed the axle pin rigidly to the handle housing (0 DoF).
   - **Revolute Mate:** Constrained the cutting wheel to the axle pin using central Mate Connectors, isolating a single rotational degree of freedom around the pin's Z-axis while locking axial translation.
 
-<video src="./media/pizza-cutter-assembly.mp4" controls width="720" title="Pizza Cutter Assembly Motion Study"></video>
+![Pizza Cutter Assembly Motion Study](Hinge-ezgif.com-video-to-gif-converter.gif)
 
 *(Fallback static render: `![Pizza Cutter Assembly](./media/pizza-cutter.png)`)*
 
